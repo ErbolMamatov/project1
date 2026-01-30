@@ -4,12 +4,14 @@ import { useState, useEffect } from "react"
 import { Swiper, SwiperSlide } from "swiper/react";
 import "swiper/css";
 
-const Categories = () => {
+const Categories = (props) => {
+  const { setCategory } = props
   const [categories, setCategories] = useState([])
 
   useEffect(() => {
     apiCategories.getCategories().then(data => {
       setCategories(data)
+      setCategory(data[0].strCategory)
     })
   }, [])
 
@@ -30,7 +32,9 @@ const Categories = () => {
           return (
 
             <SwiperSlide>
-              <div className={styles.card}>
+              <div onClick={() => {
+                setCategory(item.strCategory)
+              }} className={styles.card}>
                 <img src={item.strCategoryThumb} alt="" />
                 <h5>{item.strCategory}</h5>
               </div>
