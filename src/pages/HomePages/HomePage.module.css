@@ -1,0 +1,77 @@
+.whyUsWrap {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 24px;
+}
+
+.featureGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.featureCard {
+  padding: 24px;
+}
+
+.featureCard span {
+  display: inline-flex;
+  width: 52px;
+  height: 52px;
+  border-radius: 16px;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  margin-bottom: 18px;
+  background: rgba(6, 182, 212, 0.08);
+}
+
+.featureCard h3 {
+  margin-bottom: 10px;
+}
+
+.featureCard p,
+.stats p {
+  color: rgba(15, 23, 42, 0.66);
+}
+
+.stats {
+  padding: 28px;
+  background: linear-gradient(180deg, rgba(248, 250, 252, 1), rgba(240, 253, 244, 0.84));
+}
+
+.stats h3 {
+  font-size: 1.8rem;
+  margin-bottom: 10px;
+}
+
+.statsGrid {
+  display: grid;
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.statItem {
+  padding: 18px 20px;
+  border-radius: 22px;
+  background: rgba(255, 255, 255, 0.8);
+  border: 1px solid rgba(148, 163, 184, 0.14);
+}
+
+.statItem strong {
+  display: block;
+  font-size: 2rem;
+  line-height: 1;
+  margin-bottom: 6px;
+}
+
+.statItem span {
+  color: rgba(15, 23, 42, 0.6);
+}
+
+@media (max-width: 1050px) {
+  .whyUsWrap,
+  .featureGrid {
+    grid-template-columns: 1fr;
+  }
+}
